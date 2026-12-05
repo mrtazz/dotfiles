@@ -57,6 +57,9 @@ export MUTT_HOME=$HOME/.config/mutt
 # go setup
 export GOPATH=$HOME
 
+# make difftastic look nicer with solarized light theme
+export DFT_BACKGROUND=light
+
 # source codespaces related things if we are in one
 [ -n "$CODESPACES" ] && source ${ZSHDIR}/codespaces.zsh
 
